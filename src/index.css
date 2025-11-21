@@ -1,0 +1,225 @@
+/* ============================
+   GLOBAL RESET + BASE THEME
+=============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* Wrapper for entire app */
+.app-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* ============================
+   HEADER
+=============================== */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+.controls input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  min-width: 260px;
+  background: #ffffff;
+  transition: 0.2s ease;
+  outline: none;
+}
+
+.controls input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.controls button {
+  background: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease-out;
+}
+
+.controls button:hover {
+  background: #1e50c3;
+}
+
+/* ============================
+   MAIN GRID LAYOUT
+=============================== */
+main {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+}
+
+/* When screen is small */
+@media (max-width: 980px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================
+   GRID OF USER CARDS
+=============================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* ============================
+   CARD DESIGN
+=============================== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: 0.25s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: #e0e7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  color: #3730a3;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.email {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.card-body {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f3f4f6;
+  color: #374151;
+  font-size: 14px;
+}
+
+/* ============================
+   DETAIL PANEL
+=============================== */
+.detail {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 22px rgba(50, 50, 71, 0.08);
+  height: fit-content;
+  animation: slideIn 0.25s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.detail h2 {
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.detail p {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.detail button {
+  margin-top: 14px;
+  background: #ef4444;
+  color: #ffffff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease-in-out;
+}
+
+.detail button:hover {
+  background: #c03030;
+}
+
+/* ============================
+   FOOTER
+=============================== */
+.app-footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* EMPTY STATE */
+.empty {
+  text-align: center;
+  padding: 30px 0;
+  color: #9ca3af;
+  font-size: 16px;
+}
